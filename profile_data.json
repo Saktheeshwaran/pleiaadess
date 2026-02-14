@@ -1,0 +1,35 @@
+﻿{
+    "id":  2,
+    "user_id":  8,
+    "full_name":  "Test Creator",
+    "is_verified":  false,
+    "bio":  "Test bio for profile creation",
+    "specialization":  "Tech \u0026 Gaming",
+    "niches":  [
+                   "Tech",
+                   "Adventure",
+                   "Travel",
+                   "Finance"
+               ],
+    "portfolio_url":  "",
+    "instagram_handle":  "testcreator",
+    "instagram_followers":  1000,
+    "instagram_verified":  false,
+    "youtube_handle":  "Furniture7715",
+    "youtube_subscribers":  0,
+    "youtube_verified":  false,
+    "tiktok_handle":  "",
+    "tiktok_followers":  0,
+    "tiktok_verified":  false,
+    "total_followers":  1000,
+    "price_per_post_instagram":  1000.0,
+    "price_per_video_youtube":  5000.0,
+    "price_per_video_tiktok":  2000.0,
+    "average_rating":  0,
+    "total_campaigns_completed":  0,
+    "has_verification_badge":  false,
+    "badges":  [
+
+               ],
+    "member_since":  "2025-12-20T03:01:07"
+}

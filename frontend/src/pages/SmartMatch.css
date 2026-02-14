@@ -1,0 +1,357 @@
+.smart-match-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Inter', sans-serif;
+}
+
+.smart-match-header {
+    margin-bottom: 2rem;
+}
+
+.smart-match-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #AAA;
+    font-size: 1.1rem;
+}
+
+.btn-back {
+    background: none;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    color: #CCC;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.btn-back:hover {
+    color: #FFF;
+}
+
+/* Form Card / Wizard */
+.smart-form-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+    padding: 2.5rem;
+    border: 1px solid #f0f0f0;
+    margin-bottom: 2rem;
+}
+
+.wizard-mode {
+    max-width: 700px;
+    margin: 0 auto 3rem;
+}
+
+.wizard-step h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    color: #111;
+}
+
+/* Wizard Options */
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.radio-option {
+    display: block;
+    padding: 16px 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 1rem;
+    color: #333;
+}
+
+.radio-option:hover {
+    border-color: #bbb;
+    background-color: #fafafa;
+}
+
+.radio-option.selected {
+    border-color: #000;
+    background-color: #fafafa;
+    border-width: 1.5px;
+    font-weight: 500;
+}
+
+.radio-option input {
+    margin-right: 12px;
+}
+
+/* Wizard Grid Options */
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.grid-option {
+    padding: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #333;
+    /* Enforce dark text for visibility */
+    background-color: #fff;
+}
+
+.grid-option:hover {
+    border-color: #bbb;
+}
+
+.grid-option.selected {
+    border-color: #000;
+    background-color: #000;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #333;
+    /* Dark text for visibility */
+    font-size: 1rem;
+}
+
+.form-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Inter', sans-serif;
+    resize: vertical;
+    color: #111;
+    /* Dark text for input */
+    background-color: #fff;
+}
+
+.form-textarea::placeholder {
+    color: #888;
+}
+
+.form-textarea:focus {
+    border-color: #000;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Wizard Footer */
+.wizard-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.btn-black {
+    background: #000;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn-black:hover {
+    opacity: 0.9;
+}
+
+.btn-text {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+}
+
+.progress-bar-container {
+    height: 4px;
+    background: #eee;
+    margin-top: 1.5rem;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #000;
+    transition: width 0.3s ease;
+}
+
+/* Strategy Dashboard */
+.strategy-dashboard {
+    margin-bottom: 3rem;
+    background: #F9FAFB;
+    padding: 2rem;
+    border-radius: 12px;
+    border: 1px solid #E5E7EB;
+}
+
+.strategy-grid-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.strategy-card {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.strategy-card h3 {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    color: #6B7280;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.objective-card p {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.tip {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.5rem;
+    background: #FFFBEB;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+/* Results List (Existing styles adapted) */
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.result-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eee;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+    position: relative;
+    padding: 1.5rem;
+}
+
+.result-card.selected {
+    border-color: #000;
+    background-color: #fafafa;
+    box-shadow: 0 0 0 1px #000;
+}
+
+.result-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.match-score {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+}
+
+.match-score.excellent {
+    background: #E6FFFA;
+    color: #047857;
+}
+
+.match-score.good {
+    background: #ECFDF5;
+    color: #059669;
+}
+
+.influencer-main h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.1rem;
+}
+
+.location {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.social-stats {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    gap: 12px;
+    font-size: 0.9rem;
+    color: #444;
+}
+
+.sticky-action-bar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border: 1px solid #eee;
+}
+
+.btn-success {
+    background: #10B981;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.fade-in {
+    animation: fadeIn 0.4s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

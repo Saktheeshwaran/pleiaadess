@@ -1,0 +1,245 @@
+.login-v2-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    overflow: hidden;
+    background-color: var(--bg-primary);
+    font-family: var(--font-family);
+}
+
+.login-v2-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.v2-blob {
+    position: absolute;
+    filter: blur(80px);
+    opacity: 0.3;
+    border-radius: 50%;
+    animation: v2-blob-float 15s infinite alternate;
+}
+
+.v2-blob-1 {
+    width: 500px;
+    height: 500px;
+    background: var(--vibrant-purple);
+    top: -100px;
+    left: -100px;
+}
+
+.v2-blob-2 {
+    width: 600px;
+    height: 600px;
+    background: var(--vibrant-pink);
+    bottom: -150px;
+    right: -100px;
+    animation-delay: -5s;
+}
+
+@keyframes v2-blob-float {
+    0% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(50px, 30px) scale(1.1);
+    }
+
+    100% {
+        transform: translate(-20px, -40px) scale(0.9);
+    }
+}
+
+.login-v2-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    padding: 2rem;
+}
+
+.login-v2-header {
+    margin-bottom: 2rem;
+}
+
+.v2-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-heading);
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--text-primary);
+}
+
+.v2-brand-icon {
+    font-size: 1.25rem;
+}
+
+.login-v2-main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-v2-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 3rem;
+    border-radius: 2.5rem;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.v2-card-head {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.v2-card-head h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.v2-highlight {
+    color: var(--vibrant-purple);
+}
+
+.v2-card-head p {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+.v2-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.v2-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.v2-label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.v2-input-group label {
+    font-weight: 700;
+    font-size: 0.875rem;
+}
+
+.v2-input-group a {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--vibrant-purple);
+}
+
+.v2-input-wrapper {
+    position: relative;
+}
+
+.v2-input-wrapper input {
+    width: 100%;
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    border: 2px solid var(--gray-100);
+    background: white;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.v2-input-wrapper input:focus {
+    border-color: var(--vibrant-purple);
+}
+
+.v2-error {
+    border-color: var(--error) !important;
+}
+
+.v2-error-msg {
+    font-size: 0.75rem;
+    color: var(--error);
+    font-weight: 600;
+}
+
+.v2-btn-primary {
+    margin-top: 1rem;
+    background: linear-gradient(90deg, #A855F7, #EC4899);
+    color: white;
+    padding: 1rem;
+    border-radius: 1rem;
+    font-weight: 800;
+    font-size: 1.125rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.v2-btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(236, 72, 153, 0.3);
+}
+
+.v2-spinner {
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: v2-spin 0.8s linear infinite;
+}
+
+@keyframes v2-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.v2-card-footer {
+    margin-top: 2.5rem;
+    text-align: center;
+}
+
+.v2-card-footer p {
+    color: var(--text-secondary);
+}
+
+.v2-card-footer a {
+    color: var(--vibrant-pink);
+    font-weight: 700;
+}
+
+.login-v2-footer {
+    text-align: center;
+    padding: 1rem;
+    color: var(--text-tertiary);
+    font-size: 0.875rem;
+}
+
+@media (max-width: 480px) {
+    .login-v2-card {
+        padding: 2rem 1.5rem;
+        border-radius: 2rem;
+    }
+
+    .v2-card-head h2 {
+        font-size: 2rem;
+    }
+}

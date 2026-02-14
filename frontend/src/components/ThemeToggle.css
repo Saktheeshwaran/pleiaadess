@@ -1,0 +1,102 @@
+.theme-toggle {
+    position: relative;
+    background: var(--surface);
+    border: 2px solid var(--border-color);
+    border-radius: 999px;
+    padding: 0.25rem;
+    cursor: pointer;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-sm);
+}
+
+.theme-toggle:hover {
+    border-color: var(--primary);
+    box-shadow: var(--shadow);
+    transform: translateY(-2px);
+}
+
+.theme-toggle-track {
+    width: 60px;
+    height: 32px;
+    background: linear-gradient(135deg, var(--primary-light), var(--primary));
+    border-radius: 999px;
+    position: relative;
+    transition: background var(--transition-base);
+}
+
+[data-theme="dark"] .theme-toggle-track {
+    background: linear-gradient(135deg, #1e293b, #334155);
+}
+
+.theme-toggle-thumb {
+    position: absolute;
+    top: 2px;
+    width: 28px;
+    height: 28px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.theme-toggle-thumb.light {
+    left: 2px;
+}
+
+.theme-toggle-thumb.dark {
+    left: calc(100% - 30px);
+    background: #1e293b;
+}
+
+/* Glow effect */
+.theme-toggle-thumb::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: currentColor;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.theme-toggle:hover .theme-toggle-thumb::after {
+    opacity: 0.2;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 0.2;
+    }
+
+    50% {
+        transform: scale(1.2);
+        opacity: 0;
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .theme-toggle-track {
+        width: 50px;
+        height: 28px;
+    }
+
+    .theme-toggle-thumb {
+        width: 24px;
+        height: 24px;
+        font-size: 0.875rem;
+    }
+
+    .theme-toggle-thumb.dark {
+        left: calc(100% - 26px);
+    }
+}

@@ -1,0 +1,450 @@
+/* Campaign Invitations Page Styles */
+
+.invitations-container {
+    min-height: 100vh;
+    background: linear-gradient(180deg, var(--background) 0%, rgba(var(--primary-rgb), 0.05) 100%);
+    padding: 2rem;
+}
+
+.invitations-header {
+    max-width: 1200px;
+    margin: 0 auto 2rem;
+}
+
+.invitations-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 1rem 0 0.5rem;
+}
+
+.invitations-header .subtitle {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+
+
+/* Loading & Empty States */
+.loading-state,
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    text-align: center;
+}
+
+.loading-state .spinner {
+    width: 48px;
+    height: 48px;
+    border: 3px solid rgba(var(--primary-rgb), 0.2);
+    border-top-color: var(--primary-color);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.empty-state .empty-icon {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+}
+
+.empty-state h2 {
+    margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+/* Invitations Grid */
+.invitations-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+    gap: 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Invitation Card */
+.invitation-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.invitation-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.invitation-card.status-invited {
+    border-left: 4px solid #3B82F6;
+}
+
+.invitation-card.status-accepted {
+    border-left: 4px solid #10B981;
+}
+
+.invitation-card.status-active {
+    border-left: 4px solid #8B5CF6;
+}
+
+.invitation-card.status-completed {
+    border-left: 4px solid #A78BFA;
+}
+
+.invitation-card.status-rejected {
+    border-left: 4px solid #EF4444;
+    opacity: 0.7;
+}
+
+.invitation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.invitation-header h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+/* Status Badges */
+.status-badge {
+    padding: 0.4rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-badge.invited {
+    background: rgba(59, 130, 246, 0.2);
+    color: #3B82F6;
+}
+
+.status-badge.awaiting-payment {
+    background: rgba(245, 158, 11, 0.2);
+    color: #F59E0B;
+}
+
+.status-badge.active {
+    background: rgba(16, 185, 129, 0.2);
+    color: #10B981;
+}
+
+.status-badge.completed {
+    background: rgba(139, 92, 246, 0.2);
+    color: #8B5CF6;
+}
+
+.status-badge.rejected {
+    background: rgba(239, 68, 68, 0.2);
+    color: #EF4444;
+}
+
+/* Invitation Details */
+.invitation-details {
+    margin-bottom: 1rem;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-row .label {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+}
+
+.detail-row .value {
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.view-details-btn {
+    border-color: rgba(var(--primary-rgb), 0.3) !important;
+    color: var(--primary-color) !important;
+    background: rgba(var(--primary-rgb), 0.05) !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease !important;
+}
+
+.view-details-btn:hover {
+    background: var(--primary-color) !important;
+    color: white !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(var(--primary-rgb), 0.3);
+}
+
+/* Invitation Actions */
+.invitation-actions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+}
+
+.invitation-actions .btn {
+    flex: 1;
+}
+
+.btn-danger {
+    border-color: #EF4444 !important;
+    color: #EF4444 !important;
+}
+
+.btn-danger:hover {
+    background: rgba(239, 68, 68, 0.1) !important;
+}
+
+/* Notices */
+.payment-pending-notice,
+.ready-to-work-notice {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    margin-top: 1rem;
+}
+
+.payment-pending-notice {
+    background: rgba(245, 158, 11, 0.1);
+    border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.ready-to-work-notice {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.notice-icon {
+    font-size: 2rem;
+}
+
+.notice-text strong {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.notice-text p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+    backdrop-filter: blur(4px);
+}
+
+.modal-content {
+    background: var(--bg-primary, #1a1a2e);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 500px;
+    max-height: 90vh;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.accept-modal {
+    max-width: 550px;
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modal-header h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.modal-close {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: var(--text-primary);
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.modal-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+    max-height: 60vh;
+}
+
+.modal-footer {
+    padding: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+/* Campaign Summary in Modal */
+.campaign-summary {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(139, 92, 246, 0.1);
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+
+.campaign-summary h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.1rem;
+}
+
+.campaign-summary .rate {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #10B981;
+    margin: 0;
+}
+
+/* Date Selection */
+.date-selection {
+    margin-bottom: 1.5rem;
+}
+
+.date-selection h4 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+}
+
+.date-hint {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.date-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.date-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.date-field label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.date-field input {
+    padding: 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    font-size: 1rem;
+}
+
+.date-field input:focus {
+    outline: none;
+    border-color: var(--primary-color, #8B5CF6);
+}
+
+/* Escrow Notice */
+.escrow-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid rgba(16, 185, 129, 0.3);
+    border-radius: 12px;
+}
+
+.escrow-icon {
+    font-size: 1.5rem;
+}
+
+.escrow-text strong {
+    display: block;
+    margin-bottom: 0.25rem;
+    color: #10B981;
+}
+
+.escrow-text p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .invitations-container {
+        padding: 1rem;
+    }
+
+    .invitations-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .invitation-actions {
+        flex-direction: column;
+    }
+
+    .date-inputs {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-footer {
+        flex-direction: column;
+    }
+
+    .modal-footer .btn {
+        width: 100%;
+    }
+}
